@@ -1,0 +1,9 @@
+{
+  "服务器地址": "Server address",
+  "用户名": "Username",
+  "密码": "Password",
+  "连接 Navidrome 等 Subsonic 服务器": "Connect to Navidrome and other Subsonic-compatible servers",
+  "Navidrome、Gonic、Airsonic、Ampache 等 Subsonic 兼容服务器，例如 http://127.0.0.1:4533": "Subsonic-compatible server (Navidrome, Gonic, Airsonic, Ampache, etc.), e.g. http://127.0.0.1:4533",
+  "用明文密码登录": "Sign in with plain password",
+  "服务器不支持令牌登录时打开（例如接了 LDAP 的服务器）。密码会出现在每个请求里，请只在 HTTPS 下使用。": "Enable if the server doesn't support token auth (e.g. LDAP). The password is sent in every request; use HTTPS only."
+}

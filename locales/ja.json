@@ -1,0 +1,15 @@
+{
+  "服务器地址": "サーバーアドレス",
+  "用户名": "ユーザー名",
+  "密码": "パスワード",
+  "Can't reach the server": "サーバーに接続できません",
+  "Wrong user name or password": "ユーザー名またはパスワードが正しくありません",
+  "连接 Navidrome 等 Subsonic 服务器": "Navidrome などの Subsonic 互換サーバーに接続",
+  "Navidrome、Gonic、Airsonic、Ampache 等 Subsonic 兼容服务器，例如 http://127.0.0.1:4533": "Navidrome・Gonic・Airsonic・Ampache などの Subsonic 互換サーバー（例: http://127.0.0.1:4533）",
+  "用明文密码登录": "平文パスワードでログイン",
+  "服务器不支持令牌登录时打开（例如接了 LDAP 的服务器）。密码会出现在每个请求里，请只在 HTTPS 下使用。": "サーバーがトークン認証に対応していない場合に有効にします（LDAP など）。パスワードが各リクエストに含まれるため HTTPS 環境でのみ使用してください。",
+  "Fill in the server address, user name and password in the plugin's settings": "プラグイン設定でサーバーアドレス、ユーザー名、パスワードを入力してください",
+  "That address doesn't answer as a Subsonic server": "このアドレスは Subsonic サーバーではありません",
+  "The server turned the request down": "サーバーがリクエストを拒否しました",
+  "This server can't sign in with a token: turn on plain passwords in the plugin's settings": "このサーバーはトークンログインに対応していません。プラグイン設定で「平文パスワードでログイン」を有効にしてください"
+}

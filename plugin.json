@@ -1,0 +1,30 @@
+{
+  "id": "subsonic",
+  "name": "Subsonic",
+  "version": "0.1.0",
+  "author": "YesPlayMusic",
+  "description": "连接 Navidrome 等 Subsonic 服务器",
+  "minAppVersion": "3.0.0",
+  "main": "index.js",
+  "icon": "icon.png",
+  "playback": "stream",
+  "permissions": {
+    "network": ["{setting:server}"]
+  },
+  "settings": [
+    {
+      "key": "server",
+      "label": "服务器地址",
+      "help": "Navidrome、Gonic、Airsonic、Ampache 等 Subsonic 兼容服务器，例如 http://127.0.0.1:4533"
+    },
+    { "key": "username", "label": "用户名" },
+    { "key": "password", "label": "密码", "type": "password" },
+    {
+      "key": "plainPassword",
+      "label": "用明文密码登录",
+      "type": "boolean",
+      "help": "服务器不支持令牌登录时打开（例如接了 LDAP 的服务器）。密码会出现在每个请求里，请只在 HTTPS 下使用。"
+    }
+  ],
+  "navigation": [{ "builtin": "liked" }, { "builtin": "savedAlbums" }]
+}

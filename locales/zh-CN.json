@@ -1,0 +1,8 @@
+{
+  "Fill in the server address, user name and password in the plugin's settings": "请在插件设置里填写服务器地址、用户名和密码",
+  "Can't reach the server": "连不上服务器",
+  "That address doesn't answer as a Subsonic server": "这个地址不是 Subsonic 服务器",
+  "The server turned the request down": "服务器拒绝了这次请求",
+  "Wrong user name or password": "用户名或密码不对",
+  "This server can't sign in with a token: turn on plain passwords in the plugin's settings": "这个服务器不支持令牌登录，请在插件设置里打开「用明文密码登录」"
+}

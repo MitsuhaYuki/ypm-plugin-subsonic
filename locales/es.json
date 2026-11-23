@@ -1,0 +1,15 @@
+{
+  "服务器地址": "Dirección del servidor",
+  "用户名": "Nombre de usuario",
+  "密码": "Contraseña",
+  "Can't reach the server": "No se puede conectar con el servidor",
+  "Wrong user name or password": "Nombre de usuario o contraseña incorrectos",
+  "连接 Navidrome 等 Subsonic 服务器": "Conectar a Navidrome y otros servidores compatibles con Subsonic",
+  "Navidrome、Gonic、Airsonic、Ampache 等 Subsonic 兼容服务器，例如 http://127.0.0.1:4533": "Servidor compatible con Subsonic (Navidrome, Gonic, Airsonic, Ampache, etc.), p. ej. http://127.0.0.1:4533",
+  "用明文密码登录": "Iniciar sesión con contraseña en texto plano",
+  "服务器不支持令牌登录时打开（例如接了 LDAP 的服务器）。密码会出现在每个请求里，请只在 HTTPS 下使用。": "Actívalo si el servidor no admite autenticación por token (p. ej. LDAP). Úsalo solo con HTTPS.",
+  "Fill in the server address, user name and password in the plugin's settings": "Completa la dirección del servidor, el usuario y la contraseña en los ajustes del plugin",
+  "That address doesn't answer as a Subsonic server": "Esa dirección no responde como un servidor Subsonic",
+  "The server turned the request down": "El servidor rechazó la solicitud",
+  "This server can't sign in with a token: turn on plain passwords in the plugin's settings": "Este servidor no admite inicio de sesión por token: activa la contraseña en texto plano en los ajustes del plugin"
+}
